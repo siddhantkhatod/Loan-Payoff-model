@@ -1,1 +1,1 @@
-# Loan-Payoff-model
+# Read Loan Project notebook for further evaluation
